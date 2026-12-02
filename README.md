@@ -1,10 +1,18 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Hi%2C%20I%27m%20Imad%20Oulechgar%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Backend%20%E2%80%A2%20Flutter%20%E2%80%A2%20Databases&descAlignY=60&descAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header" />
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Software+Developer;Backend+Focused+Engineer;Flutter+%26+Mobile+Apps;Database+Systems+Lover;Always+Learning+New+Tech&center=true&width=600&height=45&color=0AFFEF&vCenter=true&pause=1000&size=22" alt="Typing SVG" />
+</div>
 
-<br/>
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+<h1>Hi 👋, I'm Imad Oulechgar</h1>
+
+<img src="https://readme-typing-svg.demolab.com/?lines=Software+Developer;Backend+Focused+Engineer;Flutter+%26+Mobile+Apps;Database+Systems+Lover;Always+Learning+New+Tech&center=false&width=520&height=45&color=0AFFEF&vCenter=true&pause=1000&size=22" alt="Typing SVG" />
+
+<br/><br/>
 
 <kbd>Clean Code</kbd> &nbsp;•&nbsp; <kbd>Scalable Systems</kbd> &nbsp;•&nbsp; <kbd>Problem Solver</kbd>
 
@@ -12,11 +20,20 @@
 
 <a href="mailto:console.imadoulechgar@gmail.com"><img src="https://img.shields.io/badge/Email-0AFFEF?style=for-the-badge&logo=gmail&logoColor=0d1117" /></a>
 <a href="https://linkedin.com/in/imadoulechgar"><img src="https://img.shields.io/badge/LinkedIn-0AFFEF?style=for-the-badge&logo=linkedin&logoColor=0d1117" /></a>
-<a href="https://github.com/your-username"><img src="https://img.shields.io/badge/GitHub-0AFFEF?style=for-the-badge&logo=github&logoColor=0d1117" /></a>
+<a href="https://github.com/imadoulechgar"><img src="https://img.shields.io/badge/GitHub-0AFFEF?style=for-the-badge&logo=github&logoColor=0d1117" /></a>
 
-</div>
+</td>
+<td width="35%" align="center">
+
+<img src="https://github.com/imadoulechgar.png" width="220" style="border-radius:50%; border:3px solid #0AFFEF;" alt="Imad Oulechgar" />
+
+</td>
+</tr>
+</table>
 
 <br/>
+
+---
 
 ## 👨‍💻 About Me
 
@@ -99,12 +116,12 @@ I turn ideas into real-world applications, and I care about how they're structur
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0AFFEF&icon_color=0AFFEF&text_color=c9d1d9" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0AFFEF&text_color=c9d1d9" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=imadoulechgar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0AFFEF&icon_color=0AFFEF&text_color=c9d1d9" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imadoulechgar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0AFFEF&text_color=c9d1d9" />
 
 <br/><br/>
 
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight&hide_border=true&background=0d1117&stroke=0AFFEF&ring=0AFFEF&fire=0AFFEF&currStreakLabel=0AFFEF" />
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=imadoulechgar&theme=tokyonight&hide_border=true&background=0d1117&stroke=0AFFEF&ring=0AFFEF&fire=0AFFEF&currStreakLabel=0AFFEF" />
 
 </div>
 
@@ -128,7 +145,7 @@ I'm open to discussing backend architecture, mobile development, and interesting
 
 <a href="mailto:console.imadoulechgar@gmail.com"><img src="https://img.shields.io/badge/Email-0AFFEF?style=for-the-badge&logo=gmail&logoColor=0d1117" /></a>
 <a href="https://linkedin.com/in/imadoulechgar"><img src="https://img.shields.io/badge/LinkedIn-0AFFEF?style=for-the-badge&logo=linkedin&logoColor=0d1117" /></a>
-<a href="https://github.com/your-username"><img src="https://img.shields.io/badge/GitHub-0AFFEF?style=for-the-badge&logo=github&logoColor=0d1117" /></a>
+<a href="https://github.com/imadoulechgar"><img src="https://img.shields.io/badge/GitHub-0AFFEF?style=for-the-badge&logo=github&logoColor=0d1117" /></a>
 
 </div>
 
