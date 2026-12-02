@@ -1,160 +1,53 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm imadoulechgar</h1>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-</div>
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
-<table>
-<tr>
-<td width="65%" valign="middle">
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=imadoulechgar"><img src="https://www.gitskins.com/api/section/stats?username=imadoulechgar&theme=github-dark&mode=dark" alt="imadoulechgar's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=imadoulechgar&theme=nightowl&hide_border=true&cache_seconds=86400" alt="imadoulechgar's GitHub Streak"  />
+</p>
 
-<h1>Hi 👋, I'm Imad Oulechgar</h1>
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=imadoulechgar&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=imadoulechgar&theme=github-dark&mode=dark" alt="imadoulechgar's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=imadoulechgar&theme=github-dark&mode=dark" alt="imadoulechgar's Activity Graph" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Software+Developer;Backend+Focused+Engineer;Flutter+%26+Mobile+Apps;Database+Systems+Lover;Always+Learning+New+Tech&center=false&width=520&height=45&color=0AFFEF&vCenter=true&pause=1000&size=22" alt="Typing SVG" />
+## 🛠️ Languages & Tools
 
-<br/><br/>
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
-<kbd>Clean Code</kbd> &nbsp;•&nbsp; <kbd>Scalable Systems</kbd> &nbsp;•&nbsp; <kbd>Problem Solver</kbd>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<br/><br/>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-<a href="mailto:console.imadoulechgar@gmail.com"><img src="https://img.shields.io/badge/Email-0AFFEF?style=for-the-badge&logo=gmail&logoColor=0d1117" /></a>
-<a href="https://linkedin.com/in/imadoulechgar"><img src="https://img.shields.io/badge/LinkedIn-0AFFEF?style=for-the-badge&logo=linkedin&logoColor=0d1117" /></a>
-<a href="https://github.com/imadoulechgar"><img src="https://img.shields.io/badge/GitHub-0AFFEF?style=for-the-badge&logo=github&logoColor=0d1117" /></a>
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-</td>
-<td width="35%" align="center">
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-<img src="https://github.com/imadoulechgar.png" width="220" style="border-radius:50%; border:3px solid #0AFFEF;" alt="Imad Oulechgar" />
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
-</td>
-</tr>
-</table>
-
-<br/>
-
----
-
-## 👨‍💻 About Me
-
-```json
-{
-  "name": "Imad Oulechgar",
-  "role": "Software Developer",
-  "focus": ["Backend Development", "Database Architecture", "Performance Optimization"],
-  "expanding_into": "Cross-platform mobile with Dart & Flutter",
-  "philosophy": "Clean code, scalable systems, solving complex problems",
-  "motto": "Always learning. Always improving. Always building."
-}
-```
-
-I turn ideas into real-world applications, and I care about how they're structured, how fast they run, and how easy they are to maintain.
-
----
-
-## 🧰 Tech Stack
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20imadoulechgar" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <div align="center">
-
-**Languages**
-<br/><br/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-<br/><br/>
-
-**Frameworks & Backend**
-<br/><br/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/REST%20APIs-0AFFEF?style=for-the-badge&logoColor=0d1117" />
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-
-<br/><br/>
-
-**Databases**
-<br/><br/>
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-
-<br/><br/>
-
-**Tools**
-<br/><br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-
+  <!---->
 </div>
 
----
+<p align="center"><sub>imadoulechgar</sub></p>
 
-## 🎯 Focus Areas
-
-| | Area | What I do |
-|:---:|:---|:---|
-| 🌐 | **Backend Development** | ASP.NET Core Web API, RESTful services, JWT authentication |
-| 📱 | **Cross-Platform Apps** | Mobile apps with Dart & Flutter |
-| 📊 | **Database Design** | Schema design, query tuning on SQL Server, PostgreSQL, Oracle |
-| ⚡ | **Performance** | Efficient queries and clean, maintainable architecture |
-| 💎 | **Clean Code** | Readable, testable, best-practice code |
-| 📈 | **Scalable Systems** | Applications built to grow with demand |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=imadoulechgar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0AFFEF&icon_color=0AFFEF&text_color=c9d1d9" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imadoulechgar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0AFFEF&text_color=c9d1d9" />
-
-<br/><br/>
-
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=imadoulechgar&theme=tokyonight&hide_border=true&background=0d1117&stroke=0AFFEF&ring=0AFFEF&fire=0AFFEF&currStreakLabel=0AFFEF" />
-
-</div>
-
----
-
-## 🔭 Currently
-
-- 📱 Building cross-platform apps with **Dart & Flutter**
-- 🔐 Strengthening **JWT authentication** and secure **REST API** design
-- 🗄️ Improving **database performance** and query optimization
-
----
-
-## 📫 Let's Connect and Have a Chat! 💬
-
-<div align="center">
-
-I'm open to discussing backend architecture, mobile development, and interesting projects.
-
-<br/>
-
-<a href="mailto:console.imadoulechgar@gmail.com"><img src="https://img.shields.io/badge/Email-0AFFEF?style=for-the-badge&logo=gmail&logoColor=0d1117" /></a>
-<a href="https://linkedin.com/in/imadoulechgar"><img src="https://img.shields.io/badge/LinkedIn-0AFFEF?style=for-the-badge&logo=linkedin&logoColor=0d1117" /></a>
-<a href="https://github.com/imadoulechgar"><img src="https://img.shields.io/badge/GitHub-0AFFEF?style=for-the-badge&logo=github&logoColor=0d1117" /></a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" />
-
-<p><b>Imad Oulechgar</b> — <i>Software Developer</i> 💻</p>
-
-</div>
+<p align="center"><sub>imadoulechgar · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=imadoulechgar">GitSkins</a></sub></p>
